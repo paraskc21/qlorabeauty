@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.DS_Store
+data/*
+!data/splits/
+data/splits/*
+!data/splits/train.jsonl
+!data/splits/val.jsonl
